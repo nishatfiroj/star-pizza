@@ -14,6 +14,25 @@ export default function Home() {
   return (
     <Base>
       <Grid container flexDirection="column">
+        <Grid style={{ padding: "120px 0" }} textAlign="center">
+          <Grid
+            style={{
+              backgroundColor: "var(--default-text-color)",
+              color: "var(--default-white)",
+              padding: "12px 24px 14px",
+              margin: "auto",
+              maxWidth: 300,
+              borderRadius: 100,
+              marginBottom: "12px",
+            }}
+          >
+            <a href="https://ordering.bigholler.com/StarPizza/">
+              <Paragraph fontSize={36}>Order now</Paragraph>
+            </a>
+          </Grid>
+          <Paragraph>A fresh pizza awaits you...</Paragraph>
+        </Grid>
+
         <Grid flex={1} padding="48px">
           <RotatingGraphic />
         </Grid>
@@ -70,25 +89,6 @@ export default function Home() {
             </Paragraph>
           </Grid>
         </Paper>
-
-        <Grid style={{ padding: "120px 0" }} textAlign="center">
-          <Grid
-            style={{
-              backgroundColor: "var(--default-text-color)",
-              color: "var(--default-white)",
-              padding: "12px 24px 14px",
-              margin: "auto",
-              maxWidth: 300,
-              borderRadius: 100,
-              marginBottom: "12px",
-            }}
-          >
-            <a href="https://ordering.bigholler.com/StarPizza/">
-              <Paragraph fontSize={36}>Order now</Paragraph>
-            </a>
-          </Grid>
-          <Paragraph>A fresh pizza awaits you...</Paragraph>
-        </Grid>
       </Grid>
     </Base>
   )
