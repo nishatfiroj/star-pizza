@@ -94,17 +94,22 @@ export default function Home() {
   )
 }
 
+const rotatingItems = [
+  "Fresh made dough",
+  "Homemade sauce",
+  "28+ years serving Roswell",
+  "Delivery and pick up!",
+]
+
 const RotatingGraphic = () => {
   return (
     <Grid container flexDirection="column" alignItems="center">
       <Paragraph>Quality is our #1 priority</Paragraph>
       <RotatingContainer>
         <Rotator>
-          <RotatingItem>Fresh made dough</RotatingItem>
-          <RotatingItem>Homemade sauce</RotatingItem>
-          <RotatingItem>25+ years serving Roswell</RotatingItem>
-          <RotatingItem>Halal choices</RotatingItem>
-          <RotatingItem>Delivery and pick up!</RotatingItem>
+          {rotatingItems.map((item, i) => (
+            <RotatingItem key={i}>{item}</RotatingItem>
+          ))}
         </Rotator>
       </RotatingContainer>
       <Paragraph>Since 1999</Paragraph>
