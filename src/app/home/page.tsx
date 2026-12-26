@@ -98,7 +98,7 @@ const rotatingItems = [
   "Fresh made dough",
   "Homemade sauce",
   "28+ years serving Roswell",
-  "Delivery and pick up!",
+  "Delivery and pick up",
 ]
 
 const RotatingGraphic = () => {
