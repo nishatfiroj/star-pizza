@@ -33,12 +33,12 @@ export default function Home() {
           <Paragraph>A fresh pizza awaits you...</Paragraph>
         </Grid>
 
-        <Grid flex={1} padding="48px">
-          <RotatingGraphic />
-        </Grid>
-
         <Grid flex={1} margin="auto" padding="56px">
           <Image src={pizza} alt="Pizza" />
+        </Grid>
+
+        <Grid flex={1} padding="48px">
+          <RotatingGraphic />
         </Grid>
 
         <Grid marginTop="100px">
